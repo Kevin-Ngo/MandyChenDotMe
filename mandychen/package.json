@@ -3,9 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.11.4",
-    "@testing-library/react": "^11.1.0",
-    "@testing-library/user-event": "^12.1.10",
     "postcss": "^8.1.4",
     "react": "^17.0.1",
     "react-dom": "^17.0.1",
@@ -16,8 +13,6 @@
   "scripts": {
     "start": "npm run watch:css && react-scripts start",
     "build": "npm run build:css && react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
     "build:css": "postcss src/assets/css/global/_tailwind.scss -o src/assets/css/global/tailwind.css",
     "watch:css": "postcss src/assets/css/global/_tailwind.scss -o src/assets/css/global/tailwind.css"
   },
