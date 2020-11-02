@@ -12,7 +12,9 @@ class Navigation extends React.Component  {
     }
 
     render() {
+        const firstLoad = this.props.firstLoad;
         const navigationOpen = this.props.navigationOpen;
+
         return (
             <div className="Navigation">
                 <div className={ classname(
@@ -23,7 +25,14 @@ class Navigation extends React.Component  {
                                     "flex-col",
                                     "justify-center",
                                     "items-center",
-                                    { hidden: navigationOpen }
+                                    "absolute",
+                                    "top-0",
+                                    "animate__animated",
+                                    {
+                                        hidden: firstLoad,
+                                        animate__fadeInLeft: navigationOpen,
+                                        animate__fadeOutLeft: !navigationOpen
+                                    }
                                     ) 
                                 }>
                     <span className="close-btn" onClick={ this.toggleState }></span>

@@ -4,6 +4,7 @@ import App from './App';
 
 import './assets/css/main.scss';
 import './assets/css/global/tailwind.css';
+import 'animate.css'
 
 ReactDOM.render(
   <React.StrictMode>

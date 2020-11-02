@@ -1,0 +1,41 @@
+.animated {
+    
+}
+
+@keyframes fadeInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+        visibility: visible;
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: translateX(-10px);
+        visibility: visible;
+    }
+
+    100% {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+@keyframes fadeOutLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+        visibility: visible;
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: translateX(-10px);
+        visibility: visible;
+    }
+
+    100% {
+        opacity: 1;
+        visibility: hidden;
+    }
+}
