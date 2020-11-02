@@ -1,25 +1,36 @@
-import logo from './logo.svg';
-import './assets/css/App.css';
+import classname from 'classnames';
+import React from 'react';
+import Navigation from './Navigation';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+class App extends React.Component  {
+    constructor(props) {
+        super(props);        
+        this.toggleNavigationState = this.toggleNavigationState.bind(this);
+        this.state = { 
+            navigationOpen : false 
+        }
+    }
+
+    toggleNavigationState() {
+        const currentState = this.state.navigationOpen;
+        this.setState({
+            navigationOpen: !currentState
+        });
+    }
+
+    render() {
+        const navigationOpen = this.state.navigationOpen;
+
+        return (
+            <div>
+                <div onClick={ this.toggleNavigationState }>Click Me</div>
+                <Navigation
+                    navigationOpen={navigationOpen}
+                    toggleNavigationState={this.toggleNavigationState}
+                />
+            </div>
+        );
+    }
 }
 
 export default App;

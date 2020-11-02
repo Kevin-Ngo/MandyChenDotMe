@@ -1,7 +1,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
-import './assets/css/index.css';
 import App from './App';
+
+import './assets/css/main.scss';
+import './assets/css/global/tailwind.css';
 
 ReactDOM.render(
   <React.StrictMode>

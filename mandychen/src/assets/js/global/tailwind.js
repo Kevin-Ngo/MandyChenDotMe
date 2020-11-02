@@ -17,6 +17,9 @@ module.exports = {
       xl: '1280px',
     },
     colors: {
+      primary: '#F4E5CE',
+      secondary: '#CBA067',
+
       transparent: 'transparent',
       current: 'currentColor',
 
