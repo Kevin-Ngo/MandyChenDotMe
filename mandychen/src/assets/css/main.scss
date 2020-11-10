@@ -1,1 +1,10 @@
 @import "navigation";
+@import "animation";
+
+html, body {
+    background-color: #F4E5CE;
+}
+
+body {
+    overflow-x: hidden;
+}

@@ -1,32 +1,138 @@
 .Navigation {
-    .close-btn {
-        position: absolute;
-        right: 32px;
-        top: 32px;
-        width: 32px;
-        height: 32px;
-        opacity: 0.5;
-
-        &:before {
-            transform: rotate(45deg);
+  .menu-btn {
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 98vw;
+  
+    &:after {
+      background:#CBA067;
+      height: 5px;
+      flex: 1;
+      content: '';
+      position: relative;
+      top: 4px;
+      margin-left: 20px;
+      width: 10%;
+    }
+  }
+    
+  /* Position and sizing of clickable cross button */
+  .bm-cross-button {
+    pointer-events: none;
+  }
+    
+  /*
+  Sidebar wrapper styles
+  Note: Beware of modifying this element as it can break the animations - you should not need to touch it in most cases
+  */
+  .bm-menu-wrap {
+    position: fixed;
+    height: 80% !important;
+    width: 50% !important;
+    top: 10%;
+    max-width: 600px !important;
+    transition: all 0.25s ease 0.1s !important;
+    box-shadow: 0px 0px 9px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Portrait and Landscape iPhone X*/
+  @media only screen 
+  and (min-device-width: 375px) 
+  and (max-device-width: 812px) 
+  and (-webkit-min-device-pixel-ratio: 3) { 
+      .bm-menu-wrap {
+          position: fixed;
+          height: 100% !important;
+          width: 100% !important;
+          top: 0%;
         }
-        &:after {
-            transform: rotate(-45deg);
+  
+        .menu-btn {
+          z-index: 1100;
+          width: 95vw;
+          display: block;
+        
+          &:after {
+            display: none;
+          }
         }
-
-        &:hover {
-            opacity: 1;
+  }
+  
+  /* Portrait */
+  @media only screen 
+  and (min-device-width: 375px) 
+  and (max-device-width: 812px) 
+  and (-webkit-min-device-pixel-ratio: 3)
+  and (orientation: portrait) { 
+      .bm-menu-wrap {
+          position: fixed;
+          height: 100% !important;
+          width: 100% !important;
+          top: 0%;
         }
-
-        &:before,
-        &:after {
-            position: absolute;
-            left: 15px;
-            content: '';
-            height: 33px;
-            width: 2px;
-            background-color: #CBA067;
+  
+        .menu-btn {
+          z-index: 1100;
+          width: 95vw;
+          display: block;
+        
+          &:after {
+            display: none;
+          }
         }
+  }
+  
+  /* Landscape */
+  @media only screen 
+  and (min-device-width: 375px) 
+  and (max-device-width: 812px) 
+  and (-webkit-min-device-pixel-ratio: 3)
+  and (orientation: landscape) { 
+      .bm-menu-wrap {
+          position: fixed;
+          height: 100% !important;
+          width: 100% !important;
+          top: 0%;
+        }
+  
+        .menu-btn {
+          z-index: 1100;
+          width: 95vw;
+          display: block;
+        
+          &:after {
+            display: none;
+          }
+        }
+  }
+    
+    /* General sidebar styles */
+    .bm-menu {
+      background: radial-gradient(#dabc94, #F4E5CE);
+      padding: 2.5em 1.5em 0;
+      font-size: 1.15em;
+    }
+    
+    /* Morph shape necessary with bubble or elastic */
+    .bm-morph-shape {
+      fill: #373a47;
+    }
+    
+    /* Wrapper for item list */
+    .bm-item-list {
+      color: #b8b7ad;
+      padding: 0.8em;
+    }
+    
+    /* Individual item */
+    .bm-item {
+      display: inline-block;
+    }
+    
+    /* Styling of overlay */
+    .bm-overlay {
+      background: rgba(0, 0, 0, 0.3);
     }
 }
-  

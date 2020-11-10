@@ -1,6 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
 import App from './App';
+import Home from './views/Home';
+import Work from './views/Work';
 
 import './assets/css/main.scss';
 import './assets/css/global/tailwind.css';
