@@ -1,0 +1,21 @@
+.max-w-xxs {
+    max-width: 15rem;
+}
+
+.max-w-xxxs {
+    max-width: 10rem;
+}
+
+.max-w-xxxxs {
+    max-width: 7.5rem;
+}
+
+.r-4 {
+    right: 4rem;
+}
+
+@media (min-width: 768px) {
+    .md\:ml-22rem {
+        margin-left: 25rem !important;
+    }
+}
