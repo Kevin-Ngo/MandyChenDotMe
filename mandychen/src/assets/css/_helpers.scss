@@ -14,8 +14,32 @@
     right: 4rem;
 }
 
+.font-size {
+    font-size: 5vmin;
+}
+
 @media (min-width: 768px) {
     .md\:ml-22rem {
         margin-left: 25rem !important;
+    }
+    
+    .md\:left-35vw {
+        left: 35vw !important;
+    }
+
+    .md\:width-50vw {
+        width: 50vw !important;
+    }
+
+    .md\:width-50p {
+        width: 50% !important;
+    }
+
+    .md\:bottom-20p {
+        bottom: 20% !important;
+    }
+     
+    .md\:bottom-20vmin {
+        bottom: 20vmin !important;
     }
 }

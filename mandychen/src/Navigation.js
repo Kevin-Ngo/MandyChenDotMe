@@ -51,7 +51,7 @@ class Navigation extends React.Component  {
                 {/* desktop navigation */}
                 <span className="menu-btn hidden md:block md:absolute top-0 right-0 mr-10 mt-5 outline-none" onClick={ this.toggleState }>
                     <img src={menuIcon}></img>
-                    <span className="font-normal absolute text-secondary text-3xl cursor-pointer outline-none select-none">
+                    <span className="font-extrabold absolute text-secondary text-3xl cursor-pointer outline-none select-none">
                         Menu
                     </span>
                 </span>    

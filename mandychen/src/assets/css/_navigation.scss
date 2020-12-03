@@ -110,13 +110,26 @@
 
 .menu-btn {
   img {
-    width: 12vw;
     max-width: 100px;
+    height: 100%;
+    width: 100%;
   }
 
   span {
     top: 49%;
     left: 57%;
     transform: translate(-50%, -50%);
+  }
+}
+
+@media (min-width: 768px) {
+  .menu-btn {
+    max-width: 100px;
+    min-width: 100px;
+
+    span {
+      //font-size: 1.75vw;
+      max-width: 110px;
+    }
   }
 }
