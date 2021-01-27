@@ -2,38 +2,25 @@ import React from 'react';
 import { BrowserRouter, Switch, Route } from 'react-router-dom';
 import { CSSTransition } from "react-transition-group";
 
+import Contact from './views/Contact';
 import Home from './views/Home';
-import Navigation from './Navigation';
 import Work from './views/Work';
 
+import Navigation from './components/Navigation';
 const routes = [
     { path: '/', label: 'Home', Component: Home },
-    { path: '/work', label: 'Work', Component: Work }
+    { path: '/work', label: 'Work', Component: Work },
+    { path: '/contact', label: 'Contact', Component: Contact }
 ];
 
-class App extends React.Component  {
-    constructor(props) {
-        super(props);        
-        this.toggleNavigationState = this.toggleNavigationState.bind(this);
-        this.state = { 
-            navigationOpen: false
-        }
-    }
-
-    toggleNavigationState() {
-        this.setState({
-            navigationOpen: !this.state.navigationOpen
-        });
-    }
-    
+class App extends React.Component  {    
     render() {
         return (
             <BrowserRouter>
                 <div className="App">
 
                     <Navigation
-                        navigationOpen={this.state.navigationOpen}
-                        toggleNavigationState={this.toggleNavigationState}
+                        routes={routes}
                     />
 
                     {
