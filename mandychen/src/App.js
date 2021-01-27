@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Switch, Route } from 'react-router-dom';
+import { BrowserRouter, Route } from 'react-router-dom';
 import { CSSTransition } from "react-transition-group";
 
 import Contact from './views/Contact';
@@ -8,9 +8,9 @@ import Work from './views/Work';
 
 import Navigation from './components/Navigation';
 const routes = [
-    { path: '/', label: 'Home', Component: Home },
-    { path: '/work', label: 'Work', Component: Work },
-    { path: '/contact', label: 'Contact', Component: Contact }
+    { path: '/', label: 'home', Component: Home },
+    { path: '/work', label: 'work', Component: Work },
+    { path: '/contact', label: 'contact', Component: Contact }
 ];
 
 class App extends React.Component  {    
@@ -18,32 +18,29 @@ class App extends React.Component  {
         return (
             <BrowserRouter>
                 <div className="App">
-
-                    <Navigation
-                        routes={routes}
-                    />
-
-                    {
-                        routes.map(
-                            ({ path, Component }) => (
-                                <Route key={path} exact path={path}>
-                                    {
-                                        <CSSTransition
-                                            in={true}
-                                            appear={true}
-                                            timeout={300}
-                                            classNames="fade"
-                                        >
-                                            <div className="page">
-                                                <Component />
-                                            </div>
-                                        </CSSTransition>
-                                    }
-                                </Route>
-                            )
-
-                        )
-                    }
+                    <div className="container mx-auto">
+                      <Navigation routes={routes}/>
+                      {
+                          routes.map(
+                              ({ path, Component }) => (
+                                  <Route key={path} exact path={path}>
+                                      {
+                                          <CSSTransition
+                                              in={true}
+                                              appear={true}
+                                              timeout={300}
+                                              classNames="fade"
+                                          >
+                                              <div className="page">
+                                                  <Component />
+                                              </div>
+                                          </CSSTransition>
+                                      }
+                                  </Route>
+                              )
+                          )
+                      }
+                    </div>
 
                 </div>
             </BrowserRouter>
