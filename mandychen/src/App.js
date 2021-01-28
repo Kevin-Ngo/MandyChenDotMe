@@ -17,7 +17,7 @@ class App extends React.Component  {
     render() {
         return (
             <BrowserRouter>
-                <div className="App">
+                <div className="App content">
                     <div className="container mx-auto">
                       <Navigation routes={routes}/>
                       {
@@ -41,7 +41,9 @@ class App extends React.Component  {
                           )
                       }
                     </div>
-
+                </div>
+                <div className="text-secondary container text-right">
+                    Coded with &#9829;/&#119136; by&nbsp;<a target="_blank" rel="noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
                 </div>
             </BrowserRouter>
         );
