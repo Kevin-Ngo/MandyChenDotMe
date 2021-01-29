@@ -27,7 +27,6 @@
     "eject": "react-scripts eject",
     "build:css": "postcss src/assets/css/global/_tailwind.scss -o src/assets/css/global/tailwind.css",
     "watch:css": "postcss src/assets/css/global/_tailwind.scss -o src/assets/css/global/tailwind.css",
-    "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
