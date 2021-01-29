@@ -43,7 +43,7 @@ class App extends React.Component  {
                     </div>
                 </div>
                 <div className="text-secondary container text-right">
-                    Coded with &#9829;/&#119136; by&nbsp;<a target="_blank" rel="noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
+                    Coded with &#9829;/&#9834; by&nbsp;<a target="_blank" rel="noopener noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
                 </div>
             </BrowserRouter>
         );
