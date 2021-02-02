@@ -1,5 +1,7 @@
 import classname from 'classnames';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import notepad from '../public/images/notepad.png';
+import { faHeart } from '@fortawesome/free-solid-svg-icons';
 import React from 'react';
 
 class Contact extends React.Component  {
@@ -14,36 +16,38 @@ class Contact extends React.Component  {
                     classname(
                         "flex",
                         "justify-center",
-                        "pt-12",
+                        "md:pt-12",
                         "relative",
                     )
                 }>
-                    <div className="absolute text-secondary text-3xl top-2/4 left-2/3 cta">
+                    <span className="leave-a-note absolute text-secondary text-3xl pt-2">
                         Leave a note.
-                    </div>
-                    <div className="absolute form">
-                        <div className="p-4">
-                            {/* <div>
-                                <label className="pr-2 text-secondary" for="name">Name</label>
-                            </div> */}
-                            <input placeholder="Name" className="rounded-md border-pink-600" type="text" name="name" id="name" />
+                    </span>
+                    <div className="px-4 ml-6 md:ml-0 contact-form w-100 z-50 pt-40">
+                        <div class="mb-3 pt-0 max-w-md">
+                            <input type="text" placeholder="Name" class="px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full"/>
                         </div>
-                        <div className="p-4">
-                            {/* <div>
-                                <label className="pr-2 text-secondary" for="Email">Email</label>
-                            </div> */}
-                            <input placeholder="Email" className="rounded-md border-pink-600" type="text" name="email" id="email" />
+                        <div class="mb-3 pt-0 max-w-md">
+                            <input type="text" placeholder="Email" class="px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full"/>
                         </div>
-                        <div className="p-4">
-                            {/* <div>
-                                <label className="pr-2 text-secondary" for="name">Message</label>
-                            </div> */}
-                            <textarea placeholder="Message" className="rounded-md border-pink-600" name="message" id="message" rows="4" cols="30">
+                        <div className="mb-3 pt-0 max-w-md">
+                            <textarea placeholder="Message" className="rounded-md border-pink-600 px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full" name="message" id="message" rows="10" cols="30">
 
                             </textarea>
                         </div>
+                        <div className="mb-3 pt-0 max-w-md text-right">
+                            <button class="text-secondary bg-primary p-2 uppercase rounded shadow hover:shadow-md outline-none focus:outline-none" type="button">
+                            <svg class="animate-spin h-5 w-4 float-left w-24" viewBox="0 0 24 24">
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path><circle class="opacity-0" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            </svg>
+
+                                {/* <span className="pl-2">Send</span> */}
+
+                                {/* <FontAwesomeIcon icon={faHeart} /> Send */}
+                            </button>
+                        </div>
                     </div>
-                    <img className="max-w-lg" src={notepad} alt="notepad" />
+                    <img class="absolute z-40 max-w-lg mt-16 md:mt-8" src={notepad} alt="notepad" />
                 </div>
             </div>
         );

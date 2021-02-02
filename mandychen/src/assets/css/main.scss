@@ -11,8 +11,15 @@ body {
         right: 70%;
     }
 
-    .form {
+    .contact-form {
         top: 15%;
         right: 40%;
+    }
+
+    @media (min-width: 768px) {
+        .leave-a-note {
+            top: 50%;
+            right: 70%;
+        }
     }
 }
