@@ -1,5 +1,7 @@
 import classname from 'classnames';
 import hero_image from '../public/images/heroimage.png';
+import signature from '../public/images/signature.png';
+import mirror_selfie from '../public/images/mirror-selfie.JPG';
 import React from 'react';
 
 class Home extends React.Component  {
@@ -14,11 +16,24 @@ class Home extends React.Component  {
                     classname(
                         "flex",
                         "justify-center",
-                        "pt-12",
                         "relative"
                     )
                 }>
-                    <img src={hero_image} alt="hero" />
+                    <div className="md:hidden">
+                        <div className="flex justify-center py-4">
+                            <img className="" src={signature} alt="signature" />
+                        </div>
+                        <div className="flex justify-center px-4 pb-4">
+                            <img className="" src={mirror_selfie} alt="mirror-selfie" />
+                        </div>
+                        <p className="text-4xl px-8 py-4 text-center text-secondary leading-tight">
+                            I'm a Los Angeles based fashion student, and digital marketing manager.
+                        </p>
+                    </div>
+
+                    <div className="hidden md:flex pt-12">
+                        <img className="" src={hero_image} alt="hero" />
+                    </div>
                 </div>
             </div>
         );

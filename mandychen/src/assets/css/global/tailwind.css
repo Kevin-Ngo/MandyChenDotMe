@@ -564,18 +564,6 @@ video {
   }
 }
 
-@media (min-width: 1536px) {
-  .container {
-    max-width: 1536px;
-  }
-}
-
-@media (min-width: 1820px) {
-  .container {
-    max-width: 1820px;
-  }
-}
-
 .space-y-0 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
   margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
@@ -19350,18 +19338,6 @@ video {
     }
   }
 
-  @media (min-width: 1536px) {
-    .sm\:container {
-      max-width: 1536px;
-    }
-  }
-
-  @media (min-width: 1820px) {
-    .sm\:container {
-      max-width: 1820px;
-    }
-  }
-
   .sm\:space-y-0 > :not([hidden]) ~ :not([hidden]) {
     --tw-space-y-reverse: 0;
     margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
@@ -38090,18 +38066,6 @@ video {
   @media (min-width: 1280px) {
     .md\:container {
       max-width: 1280px;
-    }
-  }
-
-  @media (min-width: 1536px) {
-    .md\:container {
-      max-width: 1536px;
-    }
-  }
-
-  @media (min-width: 1820px) {
-    .md\:container {
-      max-width: 1820px;
     }
   }
 
@@ -56836,18 +56800,6 @@ video {
     }
   }
 
-  @media (min-width: 1536px) {
-    .lg\:container {
-      max-width: 1536px;
-    }
-  }
-
-  @media (min-width: 1820px) {
-    .lg\:container {
-      max-width: 1820px;
-    }
-  }
-
   .lg\:space-y-0 > :not([hidden]) ~ :not([hidden]) {
     --tw-space-y-reverse: 0;
     margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
@@ -75576,18 +75528,6 @@ video {
   @media (min-width: 1280px) {
     .xl\:container {
       max-width: 1280px;
-    }
-  }
-
-  @media (min-width: 1536px) {
-    .xl\:container {
-      max-width: 1536px;
-    }
-  }
-
-  @media (min-width: 1820px) {
-    .xl\:container {
-      max-width: 1820px;
     }
   }
 

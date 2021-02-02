@@ -31,7 +31,7 @@ class App extends React.Component  {
                                               timeout={300}
                                               classNames="fade"
                                           >
-                                              <div className="page">
+                                              <div>
                                                   <Component />
                                               </div>
                                           </CSSTransition>
@@ -42,7 +42,7 @@ class App extends React.Component  {
                       }
                     </div>
                 </div>
-                <div className="text-secondary container text-right">
+                <div className="text-secondary container text-right pr-4 md:pr-0">
                     Coded with &#9829;/&#9834; by&nbsp;<a target="_blank" rel="noopener noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
                 </div>
             </BrowserRouter>
