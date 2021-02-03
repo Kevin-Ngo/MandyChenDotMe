@@ -27,7 +27,18 @@ class Contact extends React.Component  {
             isLoading: true
         });
 
-        console.log(this.state.Name);
+        const requestOptions = {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ 
+                "Name": this.state.Name,
+                "Email": this.state.Email,
+                "Message": this.state.Message
+            })
+        };
+
+        fetch('https://mandychen-email.herokuapp.com/email', requestOptions)
+        .then(data => this.setState({ isLoading: false }));
     }
 
     render() {
