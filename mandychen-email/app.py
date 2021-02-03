@@ -1,5 +1,5 @@
 # app.py
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, abort
 from flask_cors import CORS, cross_origin
 import sendgrid
 import os
@@ -15,7 +15,7 @@ def post_something():
 
     sendgrid_secret = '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'
     from_email = Email("mandychenpersonalsite@gmail.com")
-    to_email = To("kngo1207@gmail.com")
+    to_email = To("mandyhchenn@gmail.com")
     mail = Mail(from_email, to_email)
     mail.dynamic_template_data = {
         'Name': param['Name'],
@@ -33,7 +33,7 @@ def post_something():
         print(f"Response body: {body}")
         print("Dynamic Messages Sent!")
     except Exception as e:
-        print("Error: {0}".format(e))
+        abort(500, description=e)
 
     return jsonify(param)
 

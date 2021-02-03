@@ -67,7 +67,7 @@ class Contact extends React.Component  {
                             <input type="text" name="Email" onChange={(event) => this.handleChange(event)} placeholder="Email" class="px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full"/>
                         </div>
                         <div className="mb-3 pt-0 max-w-md">
-                            <textarea placeholder="Message" onChange={(event) => this.handleChange(event)} name="Message" className="rounded-md border-pink-600 px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full" name="message" id="message" rows="10" cols="30">
+                            <textarea placeholder="Message" onChange={(event) => this.handleChange(event)} name="Message" className="rounded-md border-pink-600 px-3 py-4 placeholder-secondary text-secondary relative bg-white bg-white rounded text-base border border-gray-400 outline-none focus:outline-none w-full" id="message" rows="10" cols="30">
 
                             </textarea>
                         </div>
