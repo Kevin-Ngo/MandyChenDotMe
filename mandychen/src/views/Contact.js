@@ -45,13 +45,16 @@ class Contact extends React.Component  {
         return (
             <div className={
                 classname(
-                    "Contact"
+                    "Contact",
+                    "relative",
+                    "z-40"
                 )
             }>
                 <div className={
                     classname(
                         "flex",
                         "justify-center",
+                        "pt-2",
                         "md:pt-12",
                         "relative"
                     )
