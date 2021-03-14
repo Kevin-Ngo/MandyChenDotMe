@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Route } from 'react-router-dom';
+import { BrowserRouter, Route, useLocation, matchPath } from 'react-router-dom';
 import { CSSTransition } from "react-transition-group";
 
 import Contact from './views/Contact';
@@ -13,14 +13,16 @@ const routes = [
     { path: '/contact', label: 'contact', Component: Contact }
 ];
 
-class App extends React.Component  {    
+
+
+class App extends React.Component  {  
+
     render() {
         return (
             <BrowserRouter>
                 <div className="App content min-h-screen h-screen">
                     <div className="container mx-auto h-full min-h-full">
-                        <Navigation routes={routes}/>
-
+                        <Navigation routes={routes} />
                         {
                             routes.map(
                                 ({ path, Component }) => (

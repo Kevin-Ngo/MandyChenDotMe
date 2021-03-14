@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import React from 'react';
 
 class Navigation extends React.Component  {
@@ -8,6 +8,7 @@ class Navigation extends React.Component  {
             currentPage: 'home',
             open: false
         }
+        useLocation()
     }
 
     changePage(page) {

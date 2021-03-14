@@ -6,8 +6,7 @@ class Work extends React.Component  {
         return (
             <div className={
                 classname(
-                    "Work",
-                    "h-full"
+                    "Work"
                 )
             }>
                 <div className={
