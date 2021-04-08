@@ -19,31 +19,31 @@ class App extends React.Component  {
             <BrowserRouter>
                 <div className="App content">
                     <div className="container mx-auto">
-                      <Navigation routes={routes}/>
-                      {
-                          routes.map(
-                              ({ path, Component }) => (
-                                  <Route key={path} exact path={path}>
-                                      {
-                                          <CSSTransition
-                                              in={true}
-                                              appear={true}
-                                              timeout={300}
-                                              classNames="fade"
-                                          >
-                                              <div>
-                                                  <Component />
-                                              </div>
-                                          </CSSTransition>
-                                      }
-                                  </Route>
-                              )
-                          )
-                      }
+                        <Navigation routes={routes}/>
+                        {
+                            routes.map(
+                                ({ path, Component }) => (
+                                    <Route key={path} exact path={path}>
+                                        {
+                                            <CSSTransition
+                                                in={true}
+                                                appear={true}
+                                                timeout={300}
+                                                classNames="fade"
+                                            >
+                                                <div className="">
+                                                    <Component />
+                                                </div>
+                                            </CSSTransition>
+                                        }
+                                    </Route>
+                                )
+                            )
+                        }
+                        <div className="text-secondary container text-right pr-4 md:pr-4 lg:pr-0 z-50 items-end">
+                            Coded with &#9829;/&#9834; by&nbsp;<a target="_blank" rel="noopener noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
+                        </div>
                     </div>
-                </div>
-                <div className="text-secondary container text-right pr-4 md:pr-0 z-50">
-                    Coded with &#9829;/&#9834; by&nbsp;<a target="_blank" rel="noopener noreferrer" className="italic" href="https://www.instagram.com/kvngo/">Kevin Ngo</a>
                 </div>
             </BrowserRouter>
         );

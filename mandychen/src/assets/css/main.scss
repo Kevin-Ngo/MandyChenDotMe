@@ -23,3 +23,14 @@ body {
         }
     }
 }
+
+.Work {
+    .viewer {
+        scroll-snap-type: y mandatory;
+
+        .slide {
+            scroll-snap-align: start;
+            scroll-snap-stop: normal;
+        }
+    }
+}

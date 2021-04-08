@@ -52,11 +52,13 @@ class Contact extends React.Component  {
                     classname(
                         "flex",
                         "justify-center",
+                        "sm:mt-8",
+                        "md:mt-0",
                         "md:pt-12",
                         "relative",
                     )
                 }>
-                    <span className="leave-a-note absolute text-secondary text-3xl pt-2">
+                    <span className="leave-a-note absolute text-secondary text-3xl pt-4">
                         Leave a note.
                     </span>
                     <div className="px-4 ml-6 md:ml-0 contact-form w-100 z-50 pt-40">
@@ -89,7 +91,7 @@ class Contact extends React.Component  {
                             </button>
                         </div>
                     </div>
-                    <img class="absolute z-40 max-w-lg mt-16 md:mt-8" src={notepad} alt="notepad" />
+                    <img class="absolute z-40 md:max-w-lg mt-16 md:mt-8 pt-6 md:pt-0" src={notepad} alt="notepad" />
                 </div>
             </div>
         );

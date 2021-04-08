@@ -26,7 +26,7 @@ class Navigation extends React.Component  {
     render() {
         return (
             <div className="Navigation">
-                <div className="container">
+                <div className="container sm:px-0 md:px-8">
 
                     {/* Web */}
                     <div className="hidden desktop md:flex justify-evenly pt-10 md:border-b-2 md:border-secondary md:pb-4">
@@ -67,7 +67,7 @@ class Navigation extends React.Component  {
                                         </button>
                                     </div>
                                     <div className={`flex lg:flex-grow pl-4 ${this.state.open ? "block" : "hidden"}`}>
-                                        <ul className="flex flex-col lg:flex-row list-none ml-auto text-left absolute">
+                                        <ul className="flex flex-col lg:flex-row list-none ml-auto text-left absolute z-10">
                                             {
                                                 this.props.routes.map((route, i) => {
                                                     return (

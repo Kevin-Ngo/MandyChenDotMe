@@ -20,7 +20,7 @@ class Home extends React.Component  {
                     )
                 }>
                     <div className="md:hidden">
-                        <div className="flex justify-center py-4">
+                        <div className="flex justify-center py-4 relative z-0">
                             <img className="" src={signature} alt="signature" />
                         </div>
                         <div className="flex justify-center px-4 pb-4">
@@ -31,7 +31,7 @@ class Home extends React.Component  {
                         </p>
                     </div>
 
-                    <div className="hidden md:flex pt-12">
+                    <div className="hidden md:flex pt-12 md:mt-12">
                         <img className="" src={hero_image} alt="hero" />
                     </div>
                 </div>

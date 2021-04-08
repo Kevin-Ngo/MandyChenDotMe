@@ -9,13 +9,20 @@ class Work extends React.Component  {
                     "Work"
                 )
             }>
-                <div className={
+                <article className={
                     classname(
-                        "container"
+                        "container",
+                        "viewer",
+                        "h-screen"
                     )
                 }>
-
-                </div>
+                    <section class="slide flex justify-center items-center flex-col h-screen">
+                        a
+                    </section>
+                    <section class="slide flex justify-center items-center flex-col h-screen">
+                        b
+                    </section>
+                </article>
             </div>
         );
     }
