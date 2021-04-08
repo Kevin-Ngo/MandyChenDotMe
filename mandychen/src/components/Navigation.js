@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import React from 'react';
 
 class Navigation extends React.Component  {
@@ -8,6 +8,7 @@ class Navigation extends React.Component  {
             currentPage: 'home',
             open: false
         }
+        useLocation()
     }
 
     changePage(page) {
@@ -52,11 +53,11 @@ class Navigation extends React.Component  {
 
 
                     {/* Mobile */}
-                    <div className="flex flex-wrap py-2 md:hidden">
+                    <div className="flex flex-wrap py-2 md:hidden z-50">
                         <div className="w-full">
                             <nav className="relative flex flex-wrap items-center justify-between py-3">
                                 <div className="container px-4 mx-auto flex flex-wrap items-center justify-between">
-                                    <div className="w-full relative flex justify-between md:w-auto px-4 md:static md:block md:justify-start">
+                                    <div className="w-full relative flex justify-between md:w-auto px-4 md:static md:block md:justify-start z-50">
                                         <a className="text-lg font-bold leading-relaxed inline-block mr-4 py-2 whitespace-no-wrap uppercase text-secondary" href="/">
                                             Mandy Chen
                                         </a>

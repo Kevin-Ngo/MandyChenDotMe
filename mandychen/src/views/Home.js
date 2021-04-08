@@ -9,7 +9,8 @@ class Home extends React.Component  {
         return (
             <div className={
                 classname(
-                    "Home"
+                    "Home",
+                    "z-40"
                 )
             }>
                 <div className={
@@ -26,8 +27,8 @@ class Home extends React.Component  {
                         <div className="flex justify-center px-4 pb-4">
                             <img className="" src={mirror_selfie} alt="mirror-selfie" />
                         </div>
-                        <p className="text-4xl px-8 py-4 text-center text-secondary leading-tight">
-                            I'm a Los Angeles based fashion student, and digital marketing manager.
+                        <p className="text-2xl px-8 py-4 text-center text-secondary leading-tight">
+                            I'm a Los Angeles based fashion student and freelance digital marketing manager.
                         </p>
                     </div>
 

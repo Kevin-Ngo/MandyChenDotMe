@@ -45,7 +45,9 @@ class Contact extends React.Component  {
         return (
             <div className={
                 classname(
-                    "Contact"
+                    "Contact",
+                    "relative",
+                    "z-40"
                 )
             }>
                 <div className={
@@ -55,7 +57,7 @@ class Contact extends React.Component  {
                         "sm:mt-8",
                         "md:mt-0",
                         "md:pt-12",
-                        "relative",
+                        "relative"
                     )
                 }>
                     <span className="leave-a-note absolute text-secondary text-3xl pt-4">
@@ -73,21 +75,21 @@ class Contact extends React.Component  {
 
                             </textarea>
                         </div>
-                        <div className="mb-3 pt-0 max-w-md text-right">
-                            <button class="text-secondary bg-primary p-2 uppercase rounded shadow hover:shadow-md outline-none focus:outline-none" type="button">
-                            
-                            {
-                                this.state.isLoading &&
-                                <svg class="animate-spin h-5 w-4 float-left w-16" viewBox="0 0 24 24">
-                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path><circle class="opacity-0" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                                </svg>
-                            }
-                            {
-                                !(this.state.isLoading) &&
-                                <span onClick={() => this.sendEmail()}>
-                                    <FontAwesomeIcon icon={faHeart} /> Send
-                                </span>
-                            }
+                        <div className="mb-3 pt-10 max-w-md text-right">
+                            <button class="px-4 bg-transparent text-secondary border-secondary border-2 uppercase rounded shadow hover:shadow-md outline-none focus:outline-none" type="button">
+                                {
+                                    this.state.isLoading &&
+                                    <svg class="animate-spin h-5 w-4 float-left w-16" viewBox="0 0 24 24">
+                                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path><circle class="opacity-0" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    </svg>
+                                }
+                                {
+                                    !(this.state.isLoading) &&
+                                    <span className="text-sm" onClick={() => this.sendEmail()}>
+                                        {/* <FontAwesomeIcon icon={faHeart} />  */}
+                                        Send
+                                    </span>
+                                }
                             </button>
                         </div>
                     </div>
