@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.63c8577b.chunk.css",
-    "main.js": "/static/js/main.35182844.chunk.js",
-    "main.js.map": "/static/js/main.35182844.chunk.js.map",
+    "main.js": "/static/js/main.861d5d0a.chunk.js",
+    "main.js.map": "/static/js/main.861d5d0a.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.76d1ebc9.js",
     "runtime-main.js.map": "/static/js/runtime-main.76d1ebc9.js.map",
     "static/js/2.a9abe0c1.chunk.js": "/static/js/2.a9abe0c1.chunk.js",
     "static/js/2.a9abe0c1.chunk.js.map": "/static/js/2.a9abe0c1.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.cdb5ee58f66ac88c9d62cb5b2c21e4ae.js": "/precache-manifest.cdb5ee58f66ac88c9d62cb5b2c21e4ae.js",
+    "precache-manifest.13e1b261365aa79839a398fd5b281c87.js": "/precache-manifest.13e1b261365aa79839a398fd5b281c87.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.63c8577b.chunk.css.map": "/static/css/main.63c8577b.chunk.css.map",
     "static/js/2.a9abe0c1.chunk.js.LICENSE.txt": "/static/js/2.a9abe0c1.chunk.js.LICENSE.txt",
@@ -21,6 +21,6 @@
     "static/js/runtime-main.76d1ebc9.js",
     "static/js/2.a9abe0c1.chunk.js",
     "static/css/main.63c8577b.chunk.css",
-    "static/js/main.35182844.chunk.js"
+    "static/js/main.861d5d0a.chunk.js"
   ]
 }
