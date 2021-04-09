@@ -58,7 +58,7 @@ class Work extends React.Component  {
                         <div className="md:text-xl text-secondary text-center py-4 px-6">Create eye-catching email content released to subscribers</div>
                         <div className="md:text-xl text-secondary text-center py-4 px-6">Converting viewership to orders</div>
                         <div className="md:text-xl text-secondary text-center py-4 px-6">Generate nearly $4000 in revenue in one month period through email marketing</div>
-                        <div class="text-center px-6 pb-8"><a><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
+                        <div class="text-center px-6 pb-8"><a href="https://portfolium.com/MandyChen5"><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
                     </div>
                 </div>
                 
@@ -70,7 +70,7 @@ class Work extends React.Component  {
                         </div>
                         <div className="md:text-xl text-secondary text-center py-4 px-6">Written for brand' "About Us" pages, blog writings, social media copy, and product descriptions</div>
                         <div className="md:text-xl text-secondary text-center py-4 px-6">(I was also an English tutor for 2 years+ at a community college!)</div>
-                        <div class="text-center px-6 pb-8"><a><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
+                        <div class="text-center px-6 pb-8"><a href="https://portfolium.com/MandyChen5"><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
                     </div>
                 </div>
 
@@ -88,7 +88,7 @@ class Work extends React.Component  {
                             Photography<br></br>
                             Video editing<br></br>
                         </div>
-                        <div class="text-center px-6 pb-8"><a><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
+                        <div class="text-center px-6 pb-8"><a href="https://portfolium.com/MandyChen5"><FontAwesomeIcon  className="text-4xl text-secondary" icon={faLongArrowAltRight} /></a></div>
                     </div>
                 </div>
 
