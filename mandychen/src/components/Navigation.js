@@ -8,7 +8,6 @@ class Navigation extends React.Component  {
             currentPage: 'home',
             open: false
         }
-        useLocation()
     }
 
     changePage(page) {

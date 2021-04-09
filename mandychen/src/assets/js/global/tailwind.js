@@ -12,6 +12,7 @@ module.exports = {
     colors: {
       primary: '#F1E1D4',
       secondary: '#7B584E',
+      light: '#FFF6EE',
       transparent: 'transparent',
       black: '#252B29',
       white: '#fff',
@@ -149,7 +150,8 @@ module.exports = {
     },
     backgroundColor: theme => ({
       'primary': '#F1E1D4',
-      'secondary': '#C49385'
+      'secondary': '#C49385',
+      'light': '#FFF6EE'
     }),
     backgroundPosition: {
       bottom: 'bottom',
