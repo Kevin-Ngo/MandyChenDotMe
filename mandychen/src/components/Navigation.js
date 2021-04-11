@@ -41,7 +41,7 @@ class Navigation extends React.Component  {
                                         to={route.path} 
                                         key={route.path} 
                                         onClick={ () => this.changePage(route.label) } 
-                                        className={`font-medium outline-none select-none text-secondary text-center text-4xl px-8 py-9 my-5 pb-0 mb-0 border-2 hover:rounded-oval hover:border-secondary ${activeRoute ? "border-2 rounded-oval border-secondary" : "border-transparent"}`}>
+                                        className={`font-medium outline-none select-none text-secondary text-center text-3xl px-8 py-9 my-5 pb-0 mb-0 border-2 hover:rounded-oval hover:border-secondary ${activeRoute ? "border-2 rounded-oval border-secondary" : "border-transparent"}`}>
                                             {route.label}
                                     </NavLink>
                                 </div>
