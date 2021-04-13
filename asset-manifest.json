@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/static/css/main.a993b4fa.chunk.css",
-    "main.js": "/static/js/main.3ea729af.chunk.js",
-    "main.js.map": "/static/js/main.3ea729af.chunk.js.map",
+    "main.css": "/static/css/main.5124adc1.chunk.css",
+    "main.js": "/static/js/main.b029da80.chunk.js",
+    "main.js.map": "/static/js/main.b029da80.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.76d1ebc9.js",
     "runtime-main.js.map": "/static/js/runtime-main.76d1ebc9.js.map",
-    "static/js/2.4735bfff.chunk.js": "/static/js/2.4735bfff.chunk.js",
-    "static/js/2.4735bfff.chunk.js.map": "/static/js/2.4735bfff.chunk.js.map",
+    "static/js/2.ea7fd5a0.chunk.js": "/static/js/2.ea7fd5a0.chunk.js",
+    "static/js/2.ea7fd5a0.chunk.js.map": "/static/js/2.ea7fd5a0.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.c945fc949c0977da5059257874e2af25.js": "/precache-manifest.c945fc949c0977da5059257874e2af25.js",
+    "precache-manifest.7a8d143b2e90af586264eb8e6012a7e6.js": "/precache-manifest.7a8d143b2e90af586264eb8e6012a7e6.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.a993b4fa.chunk.css.map": "/static/css/main.a993b4fa.chunk.css.map",
-    "static/js/2.4735bfff.chunk.js.LICENSE.txt": "/static/js/2.4735bfff.chunk.js.LICENSE.txt",
+    "static/css/main.5124adc1.chunk.css.map": "/static/css/main.5124adc1.chunk.css.map",
+    "static/js/2.ea7fd5a0.chunk.js.LICENSE.txt": "/static/js/2.ea7fd5a0.chunk.js.LICENSE.txt",
     "static/media/main.scss": "/static/media/Sporting_Grotesque-Regular_web.a4ea837a.ttf",
     "static/media/heroimage.png": "/static/media/heroimage.c10328f3.png",
     "static/media/mirror-selfie.JPG": "/static/media/mirror-selfie.eca8eee0.JPG",
@@ -20,8 +20,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.76d1ebc9.js",
-    "static/js/2.4735bfff.chunk.js",
-    "static/css/main.a993b4fa.chunk.css",
-    "static/js/main.3ea729af.chunk.js"
+    "static/js/2.ea7fd5a0.chunk.js",
+    "static/css/main.5124adc1.chunk.css",
+    "static/js/main.b029da80.chunk.js"
   ]
 }
