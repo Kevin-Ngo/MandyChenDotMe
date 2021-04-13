@@ -1,7 +1,5 @@
 import classname from 'classnames';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import notepad from '../public/images/notepad.png';
-import { faHeart } from '@fortawesome/free-solid-svg-icons';
 import React from 'react';
 
 class Contact extends React.Component  {

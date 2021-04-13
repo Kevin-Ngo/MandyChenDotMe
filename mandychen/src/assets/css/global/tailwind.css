@@ -11877,6 +11877,27 @@ video {
   left: auto;
 }
 
+.inset-EightyFiveVh {
+  top: 85vh;
+  right: 85vh;
+  bottom: 85vh;
+  left: 85vh;
+}
+
+.inset-NinetyVh {
+  top: 90vh;
+  right: 90vh;
+  bottom: 90vh;
+  left: 90vh;
+}
+
+.inset-TwentySevenVw {
+  top: 27vw;
+  right: 27vw;
+  bottom: 27vw;
+  left: 27vw;
+}
+
 .inset-y-0 {
   top: 0;
   bottom: 0;
@@ -11895,6 +11916,36 @@ video {
 .inset-x-auto {
   right: auto;
   left: auto;
+}
+
+.inset-y-EightyFiveVh {
+  top: 85vh;
+  bottom: 85vh;
+}
+
+.inset-x-EightyFiveVh {
+  right: 85vh;
+  left: 85vh;
+}
+
+.inset-y-NinetyVh {
+  top: 90vh;
+  bottom: 90vh;
+}
+
+.inset-x-NinetyVh {
+  right: 90vh;
+  left: 90vh;
+}
+
+.inset-y-TwentySevenVw {
+  top: 27vw;
+  bottom: 27vw;
+}
+
+.inset-x-TwentySevenVw {
+  right: 27vw;
+  left: 27vw;
 }
 
 .top-0 {
@@ -11927,6 +11978,54 @@ video {
 
 .left-auto {
   left: auto;
+}
+
+.top-EightyFiveVh {
+  top: 85vh;
+}
+
+.right-EightyFiveVh {
+  right: 85vh;
+}
+
+.bottom-EightyFiveVh {
+  bottom: 85vh;
+}
+
+.left-EightyFiveVh {
+  left: 85vh;
+}
+
+.top-NinetyVh {
+  top: 90vh;
+}
+
+.right-NinetyVh {
+  right: 90vh;
+}
+
+.bottom-NinetyVh {
+  bottom: 90vh;
+}
+
+.left-NinetyVh {
+  left: 90vh;
+}
+
+.top-TwentySevenVw {
+  top: 27vw;
+}
+
+.right-TwentySevenVw {
+  right: 27vw;
+}
+
+.bottom-TwentySevenVw {
+  bottom: 27vw;
+}
+
+.left-TwentySevenVw {
+  left: 27vw;
 }
 
 .resize-none {
@@ -30777,6 +30876,27 @@ video {
     left: auto;
   }
 
+  .sm\:inset-EightyFiveVh {
+    top: 85vh;
+    right: 85vh;
+    bottom: 85vh;
+    left: 85vh;
+  }
+
+  .sm\:inset-NinetyVh {
+    top: 90vh;
+    right: 90vh;
+    bottom: 90vh;
+    left: 90vh;
+  }
+
+  .sm\:inset-TwentySevenVw {
+    top: 27vw;
+    right: 27vw;
+    bottom: 27vw;
+    left: 27vw;
+  }
+
   .sm\:inset-y-0 {
     top: 0;
     bottom: 0;
@@ -30795,6 +30915,36 @@ video {
   .sm\:inset-x-auto {
     right: auto;
     left: auto;
+  }
+
+  .sm\:inset-y-EightyFiveVh {
+    top: 85vh;
+    bottom: 85vh;
+  }
+
+  .sm\:inset-x-EightyFiveVh {
+    right: 85vh;
+    left: 85vh;
+  }
+
+  .sm\:inset-y-NinetyVh {
+    top: 90vh;
+    bottom: 90vh;
+  }
+
+  .sm\:inset-x-NinetyVh {
+    right: 90vh;
+    left: 90vh;
+  }
+
+  .sm\:inset-y-TwentySevenVw {
+    top: 27vw;
+    bottom: 27vw;
+  }
+
+  .sm\:inset-x-TwentySevenVw {
+    right: 27vw;
+    left: 27vw;
   }
 
   .sm\:top-0 {
@@ -30827,6 +30977,54 @@ video {
 
   .sm\:left-auto {
     left: auto;
+  }
+
+  .sm\:top-EightyFiveVh {
+    top: 85vh;
+  }
+
+  .sm\:right-EightyFiveVh {
+    right: 85vh;
+  }
+
+  .sm\:bottom-EightyFiveVh {
+    bottom: 85vh;
+  }
+
+  .sm\:left-EightyFiveVh {
+    left: 85vh;
+  }
+
+  .sm\:top-NinetyVh {
+    top: 90vh;
+  }
+
+  .sm\:right-NinetyVh {
+    right: 90vh;
+  }
+
+  .sm\:bottom-NinetyVh {
+    bottom: 90vh;
+  }
+
+  .sm\:left-NinetyVh {
+    left: 90vh;
+  }
+
+  .sm\:top-TwentySevenVw {
+    top: 27vw;
+  }
+
+  .sm\:right-TwentySevenVw {
+    right: 27vw;
+  }
+
+  .sm\:bottom-TwentySevenVw {
+    bottom: 27vw;
+  }
+
+  .sm\:left-TwentySevenVw {
+    left: 27vw;
   }
 
   .sm\:resize-none {
@@ -49634,6 +49832,27 @@ video {
     left: auto;
   }
 
+  .md\:inset-EightyFiveVh {
+    top: 85vh;
+    right: 85vh;
+    bottom: 85vh;
+    left: 85vh;
+  }
+
+  .md\:inset-NinetyVh {
+    top: 90vh;
+    right: 90vh;
+    bottom: 90vh;
+    left: 90vh;
+  }
+
+  .md\:inset-TwentySevenVw {
+    top: 27vw;
+    right: 27vw;
+    bottom: 27vw;
+    left: 27vw;
+  }
+
   .md\:inset-y-0 {
     top: 0;
     bottom: 0;
@@ -49652,6 +49871,36 @@ video {
   .md\:inset-x-auto {
     right: auto;
     left: auto;
+  }
+
+  .md\:inset-y-EightyFiveVh {
+    top: 85vh;
+    bottom: 85vh;
+  }
+
+  .md\:inset-x-EightyFiveVh {
+    right: 85vh;
+    left: 85vh;
+  }
+
+  .md\:inset-y-NinetyVh {
+    top: 90vh;
+    bottom: 90vh;
+  }
+
+  .md\:inset-x-NinetyVh {
+    right: 90vh;
+    left: 90vh;
+  }
+
+  .md\:inset-y-TwentySevenVw {
+    top: 27vw;
+    bottom: 27vw;
+  }
+
+  .md\:inset-x-TwentySevenVw {
+    right: 27vw;
+    left: 27vw;
   }
 
   .md\:top-0 {
@@ -49684,6 +49933,54 @@ video {
 
   .md\:left-auto {
     left: auto;
+  }
+
+  .md\:top-EightyFiveVh {
+    top: 85vh;
+  }
+
+  .md\:right-EightyFiveVh {
+    right: 85vh;
+  }
+
+  .md\:bottom-EightyFiveVh {
+    bottom: 85vh;
+  }
+
+  .md\:left-EightyFiveVh {
+    left: 85vh;
+  }
+
+  .md\:top-NinetyVh {
+    top: 90vh;
+  }
+
+  .md\:right-NinetyVh {
+    right: 90vh;
+  }
+
+  .md\:bottom-NinetyVh {
+    bottom: 90vh;
+  }
+
+  .md\:left-NinetyVh {
+    left: 90vh;
+  }
+
+  .md\:top-TwentySevenVw {
+    top: 27vw;
+  }
+
+  .md\:right-TwentySevenVw {
+    right: 27vw;
+  }
+
+  .md\:bottom-TwentySevenVw {
+    bottom: 27vw;
+  }
+
+  .md\:left-TwentySevenVw {
+    left: 27vw;
   }
 
   .md\:resize-none {
@@ -68491,6 +68788,27 @@ video {
     left: auto;
   }
 
+  .lg\:inset-EightyFiveVh {
+    top: 85vh;
+    right: 85vh;
+    bottom: 85vh;
+    left: 85vh;
+  }
+
+  .lg\:inset-NinetyVh {
+    top: 90vh;
+    right: 90vh;
+    bottom: 90vh;
+    left: 90vh;
+  }
+
+  .lg\:inset-TwentySevenVw {
+    top: 27vw;
+    right: 27vw;
+    bottom: 27vw;
+    left: 27vw;
+  }
+
   .lg\:inset-y-0 {
     top: 0;
     bottom: 0;
@@ -68509,6 +68827,36 @@ video {
   .lg\:inset-x-auto {
     right: auto;
     left: auto;
+  }
+
+  .lg\:inset-y-EightyFiveVh {
+    top: 85vh;
+    bottom: 85vh;
+  }
+
+  .lg\:inset-x-EightyFiveVh {
+    right: 85vh;
+    left: 85vh;
+  }
+
+  .lg\:inset-y-NinetyVh {
+    top: 90vh;
+    bottom: 90vh;
+  }
+
+  .lg\:inset-x-NinetyVh {
+    right: 90vh;
+    left: 90vh;
+  }
+
+  .lg\:inset-y-TwentySevenVw {
+    top: 27vw;
+    bottom: 27vw;
+  }
+
+  .lg\:inset-x-TwentySevenVw {
+    right: 27vw;
+    left: 27vw;
   }
 
   .lg\:top-0 {
@@ -68541,6 +68889,54 @@ video {
 
   .lg\:left-auto {
     left: auto;
+  }
+
+  .lg\:top-EightyFiveVh {
+    top: 85vh;
+  }
+
+  .lg\:right-EightyFiveVh {
+    right: 85vh;
+  }
+
+  .lg\:bottom-EightyFiveVh {
+    bottom: 85vh;
+  }
+
+  .lg\:left-EightyFiveVh {
+    left: 85vh;
+  }
+
+  .lg\:top-NinetyVh {
+    top: 90vh;
+  }
+
+  .lg\:right-NinetyVh {
+    right: 90vh;
+  }
+
+  .lg\:bottom-NinetyVh {
+    bottom: 90vh;
+  }
+
+  .lg\:left-NinetyVh {
+    left: 90vh;
+  }
+
+  .lg\:top-TwentySevenVw {
+    top: 27vw;
+  }
+
+  .lg\:right-TwentySevenVw {
+    right: 27vw;
+  }
+
+  .lg\:bottom-TwentySevenVw {
+    bottom: 27vw;
+  }
+
+  .lg\:left-TwentySevenVw {
+    left: 27vw;
   }
 
   .lg\:resize-none {
@@ -87348,6 +87744,27 @@ video {
     left: auto;
   }
 
+  .xl\:inset-EightyFiveVh {
+    top: 85vh;
+    right: 85vh;
+    bottom: 85vh;
+    left: 85vh;
+  }
+
+  .xl\:inset-NinetyVh {
+    top: 90vh;
+    right: 90vh;
+    bottom: 90vh;
+    left: 90vh;
+  }
+
+  .xl\:inset-TwentySevenVw {
+    top: 27vw;
+    right: 27vw;
+    bottom: 27vw;
+    left: 27vw;
+  }
+
   .xl\:inset-y-0 {
     top: 0;
     bottom: 0;
@@ -87366,6 +87783,36 @@ video {
   .xl\:inset-x-auto {
     right: auto;
     left: auto;
+  }
+
+  .xl\:inset-y-EightyFiveVh {
+    top: 85vh;
+    bottom: 85vh;
+  }
+
+  .xl\:inset-x-EightyFiveVh {
+    right: 85vh;
+    left: 85vh;
+  }
+
+  .xl\:inset-y-NinetyVh {
+    top: 90vh;
+    bottom: 90vh;
+  }
+
+  .xl\:inset-x-NinetyVh {
+    right: 90vh;
+    left: 90vh;
+  }
+
+  .xl\:inset-y-TwentySevenVw {
+    top: 27vw;
+    bottom: 27vw;
+  }
+
+  .xl\:inset-x-TwentySevenVw {
+    right: 27vw;
+    left: 27vw;
   }
 
   .xl\:top-0 {
@@ -87398,6 +87845,54 @@ video {
 
   .xl\:left-auto {
     left: auto;
+  }
+
+  .xl\:top-EightyFiveVh {
+    top: 85vh;
+  }
+
+  .xl\:right-EightyFiveVh {
+    right: 85vh;
+  }
+
+  .xl\:bottom-EightyFiveVh {
+    bottom: 85vh;
+  }
+
+  .xl\:left-EightyFiveVh {
+    left: 85vh;
+  }
+
+  .xl\:top-NinetyVh {
+    top: 90vh;
+  }
+
+  .xl\:right-NinetyVh {
+    right: 90vh;
+  }
+
+  .xl\:bottom-NinetyVh {
+    bottom: 90vh;
+  }
+
+  .xl\:left-NinetyVh {
+    left: 90vh;
+  }
+
+  .xl\:top-TwentySevenVw {
+    top: 27vw;
+  }
+
+  .xl\:right-TwentySevenVw {
+    right: 27vw;
+  }
+
+  .xl\:bottom-TwentySevenVw {
+    bottom: 27vw;
+  }
+
+  .xl\:left-TwentySevenVw {
+    left: 27vw;
   }
 
   .xl\:resize-none {

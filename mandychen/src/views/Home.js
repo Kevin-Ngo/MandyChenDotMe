@@ -32,7 +32,7 @@ class Home extends React.Component  {
                         </p>
                     </div>
 
-                    <div className="hidden md:flex pt-12 md:mt-12">
+                    <div className="hidden md:flex pt-12 md:mt-0 md:pt-6">
                         <img className="" src={hero_image} alt="hero"/>
                     </div>
                 </div>

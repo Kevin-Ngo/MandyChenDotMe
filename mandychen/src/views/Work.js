@@ -2,7 +2,7 @@ import classname from 'classnames';
 import React from 'react';
 import ScrollSnap from 'scroll-snap'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
+import { faAngleRight, faChevronUp } from '@fortawesome/free-solid-svg-icons';
 
 function callback() {
     console.log('snapped')
@@ -23,6 +23,13 @@ class Work extends React.Component  {
 
     componentDidMount() {
         this.bindScrollSnap()
+    }
+
+    scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        })
     }
 
     render() {
@@ -129,6 +136,10 @@ class Work extends React.Component  {
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <div id="up-arrow" className="static text-center py-4 md:fixed top-NinetyVh right-TwentySevenVw cursor-pointer" onClick={() => this.scrollToTop()}>
+                    <FontAwesomeIcon  className="text-4xl text-secondary" icon={faChevronUp} />
                 </div>
             </div>
         );

@@ -286,6 +286,9 @@ module.exports = {
     inset: {
       '0': '0',
       auto: 'auto',
+      'EightyFiveVh': '85vh',
+      'NinetyVh': '90vh',
+      'TwentySevenVw': '27vw'
     },
     letterSpacing: {
       tighter: '-0.05em',
