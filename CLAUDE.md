@@ -12,7 +12,7 @@ how websites work:
 - Lead with what happened and what they can see, not how you did it.
 - Don't ask them to run commands, edit files or read code. Do it yourself and
   tell them the result.
-- When a choice is genuinely hers (how something looks, what it says), ask a
+- When a choice is genuinely theirs (how something looks, what it says), ask a
   simple question with a recommendation. Make technical choices yourself.
 - If something breaks, say what they'll notice (for example, "the site will still
   show the old version for now") and what you're doing about it.
