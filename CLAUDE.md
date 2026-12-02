@@ -17,18 +17,48 @@ how websites work:
 - If something breaks, say what they'll notice (for example, "the site will still
   show the old version for now") and what you're doing about it.
 
+## Preview first, publish only when they say OK
+
+Every change starts as a private preview on this computer. Nothing goes on the
+real site until the site owner has looked at it, is happy, and clearly tells you
+to publish ("looks good, publish it", "OK, go live"). Liking one part, or asking
+for more tweaks, is not an OK to publish.
+
+1. **Start the preview** at the beginning of the work, if it isn't already
+   running: run `bun run dev` in the background and leave it running. It serves
+   the site at http://localhost:4321 (if that port is busy, use the address it
+   prints instead) and updates by itself every time you save a
+   file, so there's no need to restart it between changes.
+2. **Make the change** they asked for.
+3. **Show them how to see it**, in plain words. For example: "Your preview is
+   ready. Open http://localhost:4321 in your web browser (or refresh the page
+   if it's already open) to see the new heading. Only you can see this preview,
+   so nothing is public yet." If you can, open it for them in the app's browser
+   pane, and point to the exact page and spot that changed.
+4. **Keep iterating.** Repeat steps 2 and 3 for every tweak they ask for. Don't
+   commit or push in between.
+5. **Publish only on their OK.** When they say they're happy and want it live,
+   follow "Publishing" below. If you're not sure whether they meant "publish",
+   ask: "Want me to put this on the live site now?"
+
+If the preview stops working (the page won't load), restart `bun run dev`
+yourself and tell them to refresh. Don't ask them to run anything.
+
 ## Turning requests into actions
 
 The site owner will describe what they want in their own words. Some common ones:
 
-| They say                                                   | You do                                                                                                                                                  |
-| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| "Publish my changes", "make it live", "put it on the site" | Run `bun run verify`, commit to `main`, push to `main`, then watch the deploy until it finishes and confirm the change is live at https://mandychen.me. |
-| "Can I see it first?", "preview it"                        | Run `bun run dev` and show them the page locally, before publishing.                                                                                    |
-| "Undo that", "put it back"                                 | Revert the commit (`git revert`), then publish as above. Never rewrite history on `main`.                                                               |
-| "Is the site working?", "did it go through?"               | Check the latest deploy run and load https://mandychen.me, then tell them in one or two sentences.                                                      |
+| They say                                                   | You do                                                                                                                                                                    |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| "Change the…", "make it…", "add a…"                        | Make the change and show it in the local preview (see above). Don't publish yet.                                                                                          |
+| "Can I see it?", "preview it", "where do I look?"          | Make sure `bun run dev` is running, then tell them to open (or refresh) http://localhost:4321 and what to look for.                                                       |
+| "Publish my changes", "make it live", "put it on the site" | This is their OK. Run `bun run verify`, commit to `main`, push to `main`, then watch the deploy until it finishes and confirm the change is live at https://mandychen.me. |
+| "Undo that", "put it back"                                 | Not published yet: undo the edit and show the preview again. Already published: revert the commit (`git revert`), then publish as above. Never rewrite history on `main`. |
+| "Is the site working?", "did it go through?"               | Check the latest deploy run and load https://mandychen.me, then tell them in one or two sentences.                                                                        |
 
-**Push straight to `main`.** The site owner wants changes committed and pushed directly
+## Publishing
+
+**Push straight to `main`, and only after their OK.** The site owner wants changes committed and pushed directly
 to `main`, not on a branch and not through a pull request. Every push to `main`
 publishes the site automatically.
 
