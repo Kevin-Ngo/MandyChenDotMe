@@ -1,0 +1,31 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="contact · Mandy Chen">
+  <!-- Top padding puts the first line on the same baseline as the first item in
+       the side menu (menu padding + name seal + gap above the menu). -->
+  <main class="px-6 pt-[142px] pb-6">
+    <ul class="flex flex-col gap-[1.375em] text-[13px] leading-snug">
+      <li>Based in Los Angeles, California.</li>
+      <li>
+        <a
+          href="mailto:mandykmchen@gmail.com"
+          class="underline underline-offset-4 hover:opacity-70"
+        >
+          Email
+        </a>
+      </li>
+      <li>
+        <a
+          href="https://www.instagram.com/mandechen"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline underline-offset-4 hover:opacity-70"
+        >
+          Social
+        </a>
+      </li>
+    </ul>
+  </main>
+</BaseLayout>

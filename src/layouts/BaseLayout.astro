@@ -3,9 +3,22 @@ import "../styles/global.css";
 
 interface Props {
   title?: string;
+  /** Which menu item to underline, if not the current page's own address. */
+  activeHref?: string;
+  /** Hide the left menu (used by the "enter" landing page). */
+  bare?: boolean;
 }
 
-const { title = "Mandy Chen" } = Astro.props;
+const { title = "Mandy Chen", activeHref, bare = false } = Astro.props;
+
+// "/" is the "enter" landing page; the production page lives at "/production".
+const links = [
+  { label: "production", href: "/production" },
+  { label: "extra", href: "/extra" },
+  { label: "contact", href: "/contact" },
+];
+
+const path = activeHref ?? (Astro.url.pathname.replace(/\/$/, "") || "/");
 ---
 
 <html lang="en">
@@ -13,8 +26,48 @@ const { title = "Mandy Chen" } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!--
+      Jura font (switched off while trying Times New Roman). To bring it back:
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link href="https://fonts.googleapis.com/css2?family=Jura:wght@300..700&display=swap" rel="stylesheet" />
+    -->
   </head>
-  <body>
-    <slot />
+  <body class:list={[!bare && "md:flex"]}>
+    <!-- Left menu: stays in place while the page scrolls -->
+    {!bare && (
+      <header class="sticky top-0 z-10 bg-(--page-bg) px-6 py-6 md:h-screen md:w-56 md:shrink-0">
+        <a href="/production" class="inline-block hover:opacity-70">
+          <img
+            src="/name-stamp.png"
+            alt="Mandy Chen"
+            width="80"
+            height="80"
+            class="size-20"
+          />
+        </a>
+        <nav class="mt-6">
+          <ul class="flex flex-col gap-3">
+            {links.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  aria-current={path === link.href ? "page" : undefined}
+                  class="hover:opacity-70 aria-[current=page]:italic"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </header>
+    )}
+    <div class="min-w-0 flex-1">
+      <slot />
+    </div>
   </body>
 </html>

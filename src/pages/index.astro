@@ -1,9 +1,19 @@
 ---
+// The "enter" landing page: one photo in the middle of the screen.
+// Clicking it enters the site (the production page).
 import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<BaseLayout>
-  <main class="flex min-h-screen items-center justify-center">
-    <h1 class="text-4xl font-semibold">Mandy Chen</h1>
+<BaseLayout title="Mandy Chen" bare>
+  <main class="flex min-h-screen items-center justify-center p-6">
+    <a href="/production" class="block" aria-label="Enter Mandy Chen's site">
+      <img
+        src="/enter.jpg"
+        alt=""
+        width="1500"
+        height="2000"
+        class="h-auto max-h-[80vh] w-auto max-w-full"
+      />
+    </a>
   </main>
 </BaseLayout>

@@ -1,0 +1,11 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectGrid from "../components/ProjectGrid.astro";
+import { projectsIn } from "../data/work";
+---
+
+<BaseLayout title="production · Mandy Chen">
+  <main class="px-6 py-6">
+    <ProjectGrid items={projectsIn("production")} />
+  </main>
+</BaseLayout>

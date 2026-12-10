@@ -1,6 +1,28 @@
 @import "tailwindcss";
 
+@theme {
+  /*
+   * Font for all text on the site.
+   * Trying Times New Roman (built into computers and phones, so nothing to load).
+   * To go back to Jura, swap in:
+   *   --font-sans: "Jura", ui-sans-serif, system-ui, sans-serif;
+   * restore the Jura <link> in BaseLayout.astro, and the -0.05em letter spacing.
+   */
+  --font-sans: "Times New Roman", Tinos, "Liberation Serif", Times, serif;
+}
+
+:root {
+  /*
+   * Site colors. Trying white with deep wine-red text.
+   * Previous look: --page-bg: #d5cccc; --page-text: #332421;
+   */
+  --page-bg: #ffffff;
+  --page-text: #622128;
+}
+
 body {
-  /* Soft blush pink */
-  background-color: #fadadd;
+  background-color: var(--page-bg);
+  color: var(--page-text);
+  /* Slightly larger base text for readability */
+  font-size: 1.125rem;
 }

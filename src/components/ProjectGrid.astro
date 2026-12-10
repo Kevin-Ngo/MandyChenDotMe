@@ -1,0 +1,46 @@
+---
+// Grid of covers for a menu page ("production" or "extra"). Each cover opens
+// that item's page. A video item loops silently as its cover.
+import { imagePath, videoSize, type Project } from "../data/work";
+
+interface Props {
+  items: Project[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="grid max-w-6xl grid-cols-1 items-start gap-6 sm:grid-cols-2">
+  {items.map((project) => (
+    <li>
+      <a href={`/work/${project.slug}`} class="group block">
+        {project.coverVideo || project.video ? (
+          <video
+            src={imagePath(project, project.coverVideo ?? project.video!)}
+            poster={imagePath(project, project.cover)}
+            aria-label={project.title}
+            width={videoSize(project)[0]}
+            height={videoSize(project)[1]}
+            class="h-auto w-full transition-opacity group-hover:opacity-85"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          />
+        ) : (
+          <img
+            src={imagePath(project, project.cover)}
+            alt={project.title}
+            width={project.landscapeCover ? 2400 : 1280}
+            height={1600}
+            class:list={[
+              "w-full transition-opacity group-hover:opacity-85",
+              project.landscapeCover ? "h-auto" : "aspect-[4/5] object-cover",
+            ]}
+          />
+        )}
+      </a>
+    </li>
+  ))}
+</ul>

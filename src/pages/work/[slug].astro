@@ -1,0 +1,102 @@
+---
+// Gallery page for one project: credits on the left, photos scrolling
+// on the right, and an X in the top corner to go back to the menu page
+// (work or extra) that lists it.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { projects, imagePath, sectionHref, videoSize } from "../../data/work";
+
+export function getStaticPaths() {
+  return projects.map((project) => ({
+    params: { slug: project.slug },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const back = sectionHref(project);
+---
+
+<BaseLayout title={`${project.title} · Mandy Chen`} activeHref={back}>
+  <main class="relative px-6 py-6">
+    <a
+      href={back}
+      aria-label="Close gallery"
+      class="fixed top-4 right-4 z-20 flex size-10 items-center justify-center text-2xl leading-none hover:opacity-60"
+    >
+      ×
+    </a>
+
+    <div class="flex flex-col gap-8 pr-10 lg:flex-row lg:gap-6">
+      <section class="text-[13px] leading-snug lg:sticky lg:top-6 lg:w-max lg:shrink-0 lg:self-start lg:text-right lg:whitespace-nowrap">
+        <h1 class="uppercase">{project.title}</h1>
+        {project.description && (
+          <p class="mt-4 max-w-56 whitespace-normal lg:ml-auto">
+            {project.description}
+          </p>
+        )}
+        {project.credits.map((group, g) => (
+          <dl class:list={["space-y-0.5", g === 0 ? "mt-4" : "mt-3"]}>
+            {group.map((credit) => (
+              <div>
+                {credit.role && <dt class="inline">{credit.role}:</dt>}{" "}
+                {credit.name && <dd class="inline">{credit.name}</dd>}
+              </div>
+            ))}
+          </dl>
+        ))}
+      </section>
+
+      <div
+        class:list={[
+          "flex flex-1 flex-col gap-6",
+          project.wide ? "max-w-6xl" : "max-w-4xl",
+        ]}
+      >
+        {project.video && (
+          <video
+            src={imagePath(project, project.video)}
+            poster={imagePath(project, project.cover)}
+            aria-label={project.title}
+            width={videoSize(project)[0]}
+            height={videoSize(project)[1]}
+            class="h-auto max-h-[95vh] w-auto max-w-full self-start"
+            autoplay
+            muted
+            playsinline
+            controls
+          />
+        )}
+        {project.images.map((file, i) =>
+          file.endsWith(".mp4") ? (
+            <video
+              src={imagePath(project, file)}
+              poster={imagePath(project, file.replace(/\.mp4$/, "-poster.jpg"))}
+              aria-label={`${project.title}, video ${i + 1}`}
+              class="h-auto max-h-[95vh] w-auto max-w-full self-start"
+              autoplay
+              muted
+              loop
+              playsinline
+              controls
+              preload="metadata"
+            />
+          ) : (
+            <img
+              src={imagePath(project, file)}
+              alt={`${project.title}, photo ${i + 1}`}
+              width={project.wide ? 2400 : 1280}
+              height={project.wide ? 1500 : 1600}
+              loading={i < 2 ? "eager" : "lazy"}
+              class:list={[
+                "h-auto w-full",
+                // Mixed tall/wide sets are capped at screen height; portrait
+                // sets run full width so they fill the space.
+                project.wide && "max-h-[95vh] object-contain object-left-top",
+              ]}
+            />
+          ),
+        )}
+      </div>
+    </div>
+  </main>
+</BaseLayout>

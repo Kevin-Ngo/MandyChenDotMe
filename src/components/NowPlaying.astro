@@ -1,0 +1,72 @@
+---
+// Small sticky "last played" bar at the bottom of every page.
+// The song comes from src/data/now-playing.json, which will later be
+// refreshed automatically from Spotify. For now it holds a placeholder.
+import song from "../data/now-playing.json";
+---
+
+<footer
+  class="fixed inset-x-0 bottom-0 z-10 flex justify-center px-4 pb-4"
+  aria-label="Last played song"
+>
+  <a
+    href={song.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex max-w-sm min-w-0 items-center gap-3 rounded-full border border-current/15 bg-[#ebe4e4]/80 py-1.5 pr-5 pl-1.5 shadow-sm backdrop-blur hover:bg-[#ebe4e4]"
+  >
+    {song.albumArt ? (
+      <img
+        src={song.albumArt}
+        alt=""
+        width="36"
+        height="36"
+        class="size-9 shrink-0 rounded-full"
+      />
+    ) : (
+      <span class="size-9 shrink-0 rounded-full bg-current/15" />
+    )}
+    <span class="flex min-w-0 flex-col leading-tight">
+      <span class="text-[10px] tracking-widest uppercase opacity-60">
+        Last played
+      </span>
+      <span class="truncate text-sm font-semibold">
+        {song.title} <span class="font-normal opacity-70">· {song.artist}</span>
+      </span>
+    </span>
+    <span class="eq flex h-3 shrink-0 items-end gap-[2px]" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </a>
+</footer>
+
+<style>
+  .eq span {
+    width: 2px;
+    background: currentColor;
+    opacity: 0.6;
+    animation: eq 1s ease-in-out infinite alternate;
+  }
+  .eq span:nth-child(2) {
+    animation-delay: -0.4s;
+  }
+  .eq span:nth-child(3) {
+    animation-delay: -0.7s;
+  }
+  @keyframes eq {
+    from {
+      height: 20%;
+    }
+    to {
+      height: 100%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .eq span {
+      animation: none;
+      height: 60%;
+    }
+  }
+</style>
